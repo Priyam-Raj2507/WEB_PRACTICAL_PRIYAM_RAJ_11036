@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Advanced DOM</title>
+</head>
+<body>
+
+<h1 id="title">Welcome</h1>
+<p class="info">This is paragraph one.</p>
+<p class="info">This is paragraph two.</p>
+
+<button onclick="updateDOM()">Update DOM</button>
+
+<script>
+function updateDOM() {
+  // Change heading text
+  document.getElementById("title").innerHTML = "DOM Updated Successfully";
+
+  // Select first paragraph
+  document.querySelector(".info").style.color = "blue";
+
+  // Update all paragraphs
+  let paragraphs = document.querySelectorAll(".info");
+  paragraphs.forEach(p => {
+    p.innerHTML += " ✔";
+  });
+}
+</script>
+
+</body>
+</html>

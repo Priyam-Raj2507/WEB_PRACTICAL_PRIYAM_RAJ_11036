@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DOM CRUD</title>
+</head>
+<body>
+
+<input type="text" id="itemText" placeholder="Enter item">
+<button onclick="addItem()">Add</button>
+
+<ul id="items"></ul>
+
+<script>
+function addItem() {
+  const text = document.getElementById("itemText").value;
+
+  const li = document.createElement("li");
+  li.innerHTML = text + " ";
+
+  const delBtn = document.createElement("button");
+  delBtn.innerHTML = "Delete";
+  delBtn.onclick = () => li.remove();
+
+  li.appendChild(delBtn);
+  document.getElementById("items").appendChild(li);
+}
+</script>
+
+</body>
+</html>

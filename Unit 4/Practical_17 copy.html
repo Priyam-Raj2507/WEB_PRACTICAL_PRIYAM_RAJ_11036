@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Event Listeners</title>
+</head>
+<body>
+
+<button id="clickBtn">Click</button>
+<p id="status"></p>
+<input type="text" id="keyInput" placeholder="Press keys">
+
+<script>
+const btn = document.getElementById("clickBtn");
+const status = document.getElementById("status");
+const input = document.getElementById("keyInput");
+
+// Mouse event
+btn.addEventListener("mouseover", () => {
+  status.innerHTML = "Mouse over button";
+});
+
+btn.addEventListener("mouseout", () => {
+  status.innerHTML = "Mouse out";
+});
+
+// Keyboard event
+input.addEventListener("keyup", (event) => {
+  status.innerHTML = "Key pressed: " + event.key;
+});
+</script>
+
+</body>
+</html>
